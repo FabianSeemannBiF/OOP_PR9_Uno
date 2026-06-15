@@ -20,6 +20,9 @@ public:
     Player& operator+=(Card* card);
     void showCards() const;
 
+    //Getters
+    std::string getName() const;
+
 protected:
     std::string name;
     std::vector<Card*> playerDeck;
