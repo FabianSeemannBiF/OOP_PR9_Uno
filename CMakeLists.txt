@@ -6,4 +6,6 @@ set(CMAKE_CXX_STANDARD 14)
 add_executable(OOP_PR9_Uno
         main.cpp
         includes/Card.h
-        src/Card.cpp)
+        src/Card.cpp
+        includes/NumberCard.h
+        src/NumberCard.cpp)
