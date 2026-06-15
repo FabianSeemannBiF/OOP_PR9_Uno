@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 4.2)
+project(OOP_PR9_Uno)
+
+set(CMAKE_CXX_STANDARD 14)
+
+add_executable(OOP_PR9_Uno
+        main.cpp)
