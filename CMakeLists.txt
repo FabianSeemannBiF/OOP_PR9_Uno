@@ -4,4 +4,6 @@ project(OOP_PR9_Uno)
 set(CMAKE_CXX_STANDARD 14)
 
 add_executable(OOP_PR9_Uno
-        main.cpp)
+        main.cpp
+        includes/Card.h
+        src/Card.cpp)
