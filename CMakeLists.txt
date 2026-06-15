@@ -8,4 +8,6 @@ add_executable(OOP_PR9_Uno
         includes/Card.h
         src/Card.cpp
         includes/NumberCard.h
-        src/NumberCard.cpp)
+        src/NumberCard.cpp
+        includes/SpecialCard.h
+        src/SpecialCard.cpp)
